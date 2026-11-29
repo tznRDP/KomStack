@@ -234,6 +234,10 @@ metadata:
           4:
             url_poster: https://raw.githubusercontent.com/tznRDP/KomStack/main/Kometa/Metadata/Shows/Beck%20(1999)/S10E04.png
             url_background: https://raw.githubusercontent.com/tznRDP/KomStack/main/Kometa/Metadata/Shows/Beck%20(1999)/S10E04_background.png
+      11:
+        episodes:
+          1:
+            url_poster: https://raw.githubusercontent.com/tznRDP/KomStack/main/Kometa/Metadata/Shows/Beck%20(1999)/S11E01.png
 
   394341: # TVDB id for Thin Blue Line (2021). Background from this repo, season posters from MediUX.
 #    url_poster: https://api.mediux.pro/assets/a55b7ee0-85ea-41d4-80f9-1671a970aa3d
