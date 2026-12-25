@@ -28,7 +28,7 @@ import cairosvg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-VERSION = "1.3.2"
+VERSION = "1.3.3"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 X0, Y0 = 43, 43                  # the logo's top-left corner on the poster
@@ -141,6 +141,7 @@ TINTS = {
         "euphoria": "svg",
         "succession": "svg",
         "thelastofus": "svg",
+        "harrypotter": dict(gradient=["#eed3a8", "#d3b58c", "#ab906d"], angle=90),  # HBO ORIGINAL's gold on the season 1 poster
         "houseofthedragon": dict(mottle=["#5e2a12", "#8f4c2b", "#b8703f"], bevel=["#1e0d04", "#ffe0c4"], outline="#1e0d04"),
     },
     "HBO Max": {
