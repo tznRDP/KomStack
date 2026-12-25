@@ -777,6 +777,8 @@ overlays:
     template: {name: TintedLogo, folder: HBO, file: HBO_chernobyl, tvdb: 360893}
   HBO Euphoria:
     template: {name: TintedLogo, folder: HBO, file: HBO_euphoria, tvdb: 360261}
+  HBO Harry Potter:
+    template: {name: TintedLogo, folder: HBO, file: HBO_harrypotter, tvdb: 433637}
   HBO House of the Dragon:
     template: {name: TintedLogo, folder: HBO, file: HBO_houseofthedragon, tvdb: 371572}
   HBO Succession:
