@@ -51,7 +51,12 @@ Kometa/
         └── <Studio>/
             ├── Source/        # the original logo or its parts, .svg or .png
             └── Label/         # <Name>_White.png and <Name>_Black.png
+Icons/                         # not Kometa's: the pictures on Verdict's and Defib's Discord messages
+├── Defib.png
+└── Verdict.png
 ```
+
+Both apps link straight to their picture in `Icons/` on `main`, so don't move or rename those two.
 
 ## Usage
 
